@@ -1,0 +1,342 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #203448;
+    line-height: 1.6;
+}
+
+a {
+    color: #16a9ed;
+    text-decoration: none;
+}
+a i {
+    font-size: 22px;
+    color: rgb(255, 255, 255);
+}
+
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 62px;
+    height: 100vh;
+
+    background-color: #1c2b36;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 24px;
+    padding: 24px 0;
+}
+
+.sidebar a {
+    color: white;
+    font-size: 22px;
+}
+
+
+main {
+    margin-left: 62px;
+}
+
+
+.home {
+    min-height: 340px;
+
+    background:
+        linear-gradient(rgba(0,0,0,.58), rgba(0,0,0,.58)),
+        url("./images/banner.jpg")
+        center / cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+
+    padding: 48px 24px;
+}
+
+.home-content {
+    max-width: 620px;
+}
+
+.home h1 {
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.home p {
+    font-size: 15px;
+    margin-bottom: 24px;
+}
+
+
+.button {
+    display: inline-block;
+
+    background-color: #1c2b36;
+    color: white;
+
+    padding: 11px 24px;
+    border-radius: 3px;
+
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #29475d;
+}
+
+.blue-button {
+    background-color: #16a9ed;
+}
+
+.blue-button:hover {
+    background-color: #078fce;
+}
+
+
+.gallery-section {
+    padding: 48px 3% 64px;
+    text-align: center;
+}
+
+.gallery-section h2 {
+    font-size: 27px;
+    font-weight: normal;
+    margin-bottom: 38px;
+}
+
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.gallery-item {
+    flex: 1 1 calc(25% - 14px);
+
+    aspect-ratio: 1 / 1;
+
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+    transition: transform 0.3s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-action {
+    margin-top: 12px;
+}
+
+
+.last-section {
+    background-color: #d2d2d2;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 48px;
+
+    padding: 58px 13%;
+}
+
+.about,
+.contact {
+    flex: 1 1 280px;
+    min-width: 0;
+}
+
+.last-section h2 {
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 16px;
+}
+
+.about p {
+    font-size: 14px;
+    text-align: justify;
+    margin-bottom: 22px;
+}
+
+
+.socials {
+    display: flex;
+    gap: 17px;
+}
+
+.socials a i {
+    font-size: 22px;
+    color: #16a9ed;
+}
+
+
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.field label {
+    font-size: 13px;
+}
+
+.field input,
+.field textarea {
+    width: 100%;
+
+    padding: 11px 12px;
+
+    border: 1px solid #e4e4e4;
+    border-radius: 3px;
+
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.field textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact button {
+    width: 100%;
+    margin-top: 8px;
+    border: none;
+}
+
+
+.copyright {
+    background-color: white;
+
+    text-align: center;
+
+    padding: 24px 16px;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+
+
+    .sidebar {
+        width: 39px;
+        gap: 22px;
+        padding-top: 25px;
+    }
+
+    .sidebar a {
+        font-size: 17px;
+    }
+
+    main {
+        margin-left: 39px;
+    }
+
+
+    .home {
+        min-height: 257px;
+        padding: 38px 16px;
+    }
+
+    .home h1 {
+        font-size: 23px;
+    }
+
+    .home p {
+        font-size: 12px;
+    }
+
+    .button {
+        padding: 9px 20px;
+        font-size: 12px;
+    }
+
+
+    .gallery-section {
+        padding: 38px 5% 40px;
+    }
+
+    .gallery-section h2 {
+        font-size: 22px;
+        margin-bottom: 30px;
+    }
+
+    .gallery {
+        gap: 10px;
+    }
+
+    .gallery-item {
+        flex: 1 1 calc(50% - 10px);
+    }
+
+
+    .last-section {
+        flex-direction: column;
+        gap: 30px;
+
+        padding: 40px 12%;
+    }
+
+    .last-section h2 {
+        font-size: 18px;
+    }
+
+    .about p {
+        font-size: 12px;
+    }
+
+    .field input,
+    .field textarea {
+        font-size: 12px;
+    }
+
+    .field textarea {
+        min-height: 116px;
+    }
+
+
+    .copyright {
+        padding: 20px 12px;
+        font-size: 11px;
+    }
+}
+
+
+
